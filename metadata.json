@@ -1,0 +1,6 @@
+{
+  "name": "The Smart Gujarat",
+  "description": "An AI-powered dual-language news portal for Gujarat, featuring smart article summarization, translations, and custom news generation powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
